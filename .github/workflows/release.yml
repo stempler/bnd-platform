@@ -14,13 +14,13 @@ concurrency:
 
 env:
   # renovate: datasource=npm depName=@semantic-release/changelog
-  SEMANTIC_RELEASE_CHANGELOG_VERSION: 7.0.0
+  SEMANTIC_RELEASE_CHANGELOG_VERSION: 8.0.0
 
   # renovate: datasource=npm depName=@semantic-release/exec
-  SEMANTIC_RELEASE_EXEC_VERSION: 7.1.0
+  SEMANTIC_RELEASE_EXEC_VERSION: 8.0.1
 
   # renovate: datasource=npm depName=@semantic-release/git
-  SEMANTIC_RELEASE_GIT_VERSION: 11.0.1
+  SEMANTIC_RELEASE_GIT_VERSION: 12.0.0
 
   # renovate: datasource=npm depName=conventional-changelog-conventionalcommits
   CONVENTIONAL_CHANGELOG_CONVENTIONALCOMMITS_VERSION: 9.3.1
@@ -109,7 +109,7 @@ jobs:
           GRADLE_PUBLISH_SECRET: ${{ secrets.GRADLE_PUBLISH_SECRET }}
         with:
           dry_run: ${{ inputs.dryRun }}
-          semantic_version: 25.0.9
+          semantic_version: 26.0.3
 
           extra_plugins: "@semantic-release/changelog@\
             ${{ env.SEMANTIC_RELEASE_CHANGELOG_VERSION }} \
